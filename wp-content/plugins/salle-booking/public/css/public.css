@@ -1,0 +1,147 @@
+/* ── Salle Booking – Public CSS ── */
+.sb-booking {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 28px;
+    max-width: 680px;
+    margin: 24px auto;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    box-shadow: 0 2px 12px rgba(0,0,0,.06);
+}
+
+.sb-booking__header h3 {
+    margin: 0 0 6px;
+    font-size: 22px;
+    color: #2c3e50;
+}
+.sb-booking__desc { color: #666; margin: 0 0 20px; }
+
+.sb-step { transition: all .2s; }
+.sb-step--hidden { display: none; }
+
+.sb-step h4 {
+    color: #2c3e50;
+    font-size: 16px;
+    margin: 0 0 16px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #ecf0f1;
+}
+
+.sb-row { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 14px; }
+.sb-field { flex: 1; min-width: 200px; display: flex; flex-direction: column; gap: 5px; }
+.sb-field label { font-size: 13px; font-weight: 600; color: #555; }
+.sb-req { color: #e74c3c; }
+
+.sb-field input,
+.sb-field select,
+.sb-field textarea {
+    border: 1px solid #d0d0d0;
+    border-radius: 6px;
+    padding: 10px 12px;
+    font-size: 14px;
+    transition: border-color .2s;
+    font-family: inherit;
+}
+.sb-field input:focus,
+.sb-field select:focus,
+.sb-field textarea:focus {
+    outline: none;
+    border-color: #2c3e50;
+    box-shadow: 0 0 0 3px rgba(44,62,80,.1);
+}
+
+/* Boutons */
+.sb-btn {
+    display: inline-block;
+    padding: 11px 22px;
+    border-radius: 6px;
+    border: none;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all .2s;
+    text-decoration: none;
+}
+.sb-btn--primary { background: #2c3e50; color: #fff; }
+.sb-btn--primary:hover { background: #1a252f; }
+.sb-btn--outline { background: transparent; color: #2c3e50; border: 2px solid #2c3e50; }
+.sb-btn--outline:hover { background: #f0f0f0; }
+.sb-btn-check-creneaux { background: #2980b9; color: #fff; margin-top: 4px; }
+.sb-btn-check-creneaux:hover { background: #1a6a9a; }
+
+/* Grille créneaux */
+.sb-creneaux-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.sb-creneau {
+    padding: 10px 16px;
+    border-radius: 6px;
+    border: 2px solid #d0d0d0;
+    background: #fff;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all .15s;
+    text-align: center;
+    min-width: 110px;
+}
+.sb-creneau--libre:hover { border-color: #2980b9; background: #eaf4fb; color: #2980b9; }
+.sb-creneau--selected { border-color: #2c3e50; background: #2c3e50; color: #fff; }
+.sb-creneau--occupe {
+    background: #f8f8f8;
+    color: #bbb;
+    cursor: not-allowed;
+    border-color: #eee;
+    text-decoration: line-through;
+}
+.sb-creneau__label { display: block; }
+.sb-creneau__status { display: block; font-size: 11px; margin-top: 2px; font-weight: 400; }
+
+/* Récap */
+.sb-recap {
+    background: #f0f4f8;
+    border-left: 4px solid #2c3e50;
+    border-radius: 4px;
+    padding: 14px 18px;
+    margin: 16px 0;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.sb-form-actions { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-top: 8px; }
+
+/* Succès */
+.sb-success {
+    text-align: center;
+    padding: 32px 16px;
+}
+.sb-success__icon { font-size: 52px; margin-bottom: 12px; }
+.sb-success h4 { font-size: 22px; color: #27ae60; margin: 0 0 10px; }
+.sb-success p { color: #555; margin-bottom: 20px; }
+
+/* Erreur / Loading */
+.sb-error { color: #e74c3c; font-weight: 600; margin-top: 10px; min-height: 20px; }
+.sb-loading { display: flex; align-items: center; gap: 10px; color: #666; margin-top: 10px; }
+.sb-loading--hidden { display: none; }
+.sb-spinner {
+    width: 18px; height: 18px;
+    border: 3px solid #ddd;
+    border-top-color: #2c3e50;
+    border-radius: 50%;
+    animation: sb-spin .7s linear infinite;
+    display: inline-block;
+}
+@keyframes sb-spin { to { transform: rotate(360deg); } }
+
+/* Toutes les salles */
+.sb-all-salles { display: flex; flex-direction: column; gap: 24px; }
+
+@media (max-width: 500px) {
+    .sb-booking { padding: 18px; }
+    .sb-row { flex-direction: column; }
+    .sb-creneaux-grid { justify-content: center; }
+}

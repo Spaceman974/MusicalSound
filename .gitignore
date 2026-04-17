@@ -1,0 +1,22 @@
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+error_log
+
+# Cache temporaire
+wp-content/cache/
+wp-content/upgrade/
+
+# Dépendances facultatives si présentes
+node_modules/
+vendor/
+
+# Fichier local sensible (optionnel)
+wp-config.php
+
+*.sql
+*.zip
+*.tar.gz

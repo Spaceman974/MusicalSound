@@ -1,0 +1,67 @@
+/* ── Salle Booking – Admin CSS ── */
+.sb-wrap h1 { margin-bottom: 24px; }
+
+.sb-stats {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 32px;
+    flex-wrap: wrap;
+}
+.sb-stat {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px 28px;
+    text-align: center;
+    min-width: 120px;
+    border-top: 4px solid #c0c0c0;
+}
+.sb-stat--warning { border-top-color: #f39c12; }
+.sb-stat--success { border-top-color: #27ae60; }
+.sb-stat--info    { border-top-color: #2980b9; }
+.sb-stat__nb    { display: block; font-size: 36px; font-weight: 700; color: #2c3e50; }
+.sb-stat__label { display: block; font-size: 13px; color: #666; margin-top: 4px; }
+
+.sb-table { border-collapse: collapse; margin-top: 8px; }
+.sb-table th { background: #2c3e50; color: #fff; padding: 10px 14px; text-align: left; }
+.sb-table td { padding: 10px 14px; vertical-align: middle; border-bottom: 1px solid #eee; }
+.sb-table tbody tr:hover { background: #f9f9f9; }
+.sb-notes-row td { background: #fffbf0; font-size: 13px; color: #666; padding: 6px 14px; }
+
+.sb-badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+}
+.sb-badge--en_attente { background: #fff3cd; color: #856404; }
+.sb-badge--approuve   { background: #d4edda; color: #155724; }
+.sb-badge--refuse     { background: #f8d7da; color: #721c24; }
+.sb-badge--annule     { background: #e2e3e5; color: #383d41; }
+
+.sb-filters { display: flex; gap: 10px; align-items: center; margin-bottom: 20px; flex-wrap: wrap; }
+.sb-filters select, .sb-filters input[type=date] { height: 32px; border-radius: 4px; border: 1px solid #ccc; padding: 0 8px; }
+
+.sb-card {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 24px;
+    margin-bottom: 24px;
+    max-width: 700px;
+}
+.sb-form { display: flex; flex-direction: column; gap: 12px; }
+.sb-form-row { display: flex; align-items: center; gap: 12px; }
+.sb-form-row label { min-width: 110px; font-weight: 600; color: #444; }
+.sb-form-row select,
+.sb-form-row input[type=text],
+.sb-form-row input[type=date] { flex: 1; max-width: 300px; }
+
+.sb-empty { color: #666; font-style: italic; padding: 16px 0; }
+.sb-msg   { margin-left: 12px; font-weight: 600; }
+.sb-msg--ok  { color: #27ae60; }
+.sb-msg--err { color: #e74c3c; }
+
+.sb-actions { white-space: nowrap; }
+.sb-actions .button { margin-right: 4px; }
